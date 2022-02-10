@@ -1,0 +1,2 @@
+This ICP4 demonstrates the use case of fetching GitHub profile details of particular user. 
+User need to give the input of user Id of GitHub they want to fetch, by using the jQuery and JavaScript , it will fetch the GitHub user details and displays some details like Name, Id, URL etc. 
