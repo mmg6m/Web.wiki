@@ -1,0 +1,1 @@
+In this ICP6 we have developed a UI which consists of nearest restaurants details and our favorite recipes based on location. We have achieved this using the API's.
