@@ -1,0 +1,1 @@
+In this ICP8 we have developed a UI interface app using Android Studio. In this , it contains Login page where user needs to give admin credentials and Logout page where user needs to click Logout to log out of the Application.
