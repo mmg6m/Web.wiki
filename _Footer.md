@@ -1,0 +1,1 @@
+This ICP is all about demonstrating the use case of pizza ordering app where there are features like adding toppings, size, quantity, total price, order summary and emailing the order summary to the user
